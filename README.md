@@ -80,7 +80,7 @@ ResumeIQ Agent
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/yourusername/resumeiq-agent.git
+git clone https://github.com/anshika-codes-AI/ResumeIQ.git
 cd resumeiq-agent
 ```
 
