@@ -180,15 +180,6 @@ Suggestions:
 
 ---
 
-## 📸 Demo (Optional)
-
-You can add screenshots of the Streamlit UI here.
-
-Example:
-
-```
-screenshots/dashboard.png
-```
 
 ---
 
@@ -198,9 +189,7 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 ---
 
-## 📜 License
 
-This project is licensed under the MIT License.
 
 ---
 
