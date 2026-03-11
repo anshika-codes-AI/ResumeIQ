@@ -6,3 +6,4 @@ pydantic
 python-dotenv
 langchain-core>=0.1.0,<1.0.0
 langchain-groq>=0.0.9,<1.0.0
+streamlit
